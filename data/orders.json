@@ -1,0 +1,97 @@
+[
+  {
+    "_id": { "$oid": "00000001" },
+    "customer_id": { "$oid": "65000001" },
+    "created_at": { "$date": "2024-03-01T10:00:00Z" },
+    "status": "DELIVERED",
+    "fulfillment": { "status": "DONE", "assigned_at": { "$date": "2024-03-01T10:15:00Z" } },
+    "items": [
+      { "product_id": { "$oid": "95000001" }, "name": "Plantilla React", "quantity": 1, "unit_price": 45.0 }
+    ],
+    "payments": [
+      { "attempt_id": 1, "status": "APPROVED", "method": "PayPal", "date": { "$date": "2024-03-01T10:05:00Z" } }
+    ],
+    "status_history": [
+      { "from_status": "CREATED", "to_status": "PAID", "changed_at": { "$date": "2024-03-01T10:05:00Z" }, "changed_by": "system" },
+      { "from_status": "PAID", "to_status": "DELIVERED", "changed_at": { "$date": "2024-03-01T11:00:00Z" }, "changed_by": "admin" }
+    ]
+  },
+  {
+    "_id": { "$oid": "00000002" },
+    "customer_id": { "$oid": "65000002" },
+    "created_at": { "$date": "2024-03-02T15:00:00Z" },
+    "status": "PAID",
+    "fulfillment": { "status": "PENDING", "assigned_at": null },
+    "items": [
+      { "product_id": { "$oid": "95000003" }, "name": "Auditoría Web", "quantity": 1, "unit_price": 150.0 },
+      { "product_id": { "$oid": "95000007" }, "name": "Soporte", "quantity": 2, "unit_price": 40.0 }
+    ],
+    "payments": [
+      { "attempt_id": 1, "status": "FAILED", "method": "Credit Card", "date": { "$date": "2024-03-02T15:01:00Z" } },
+      { "attempt_id": 2, "status": "APPROVED", "method": "Credit Card", "date": { "$date": "2024-03-02T15:03:00Z" } }
+    ],
+    "status_history": [
+      { "from_status": "CREATED", "to_status": "PAID", "changed_at": { "$date": "2024-03-02T15:03:00Z" }, "changed_by": "payment_service" }
+    ]
+  },
+  {
+    "_id": { "$oid": "00000003" },
+    "customer_id": { "$oid": "65000001" },
+    "created_at": { "$date": "2024-03-05T09:00:00Z" },
+    "status": "PAID",
+    "fulfillment": { "status": "PENDING", "assigned_at": null },
+    "items": [ { "product_id": { "$oid": "95000005" }, "name": "Sesión Python", "quantity": 1, "unit_price": 60.0 } ],
+    "payments": [ { "attempt_id": 1, "status": "APPROVED", "method": "Credit Card", "date": { "$date": "2024-03-05T09:05:00Z" } } ],
+    "status_history": [ { "from_status": "CREATED", "to_status": "PAID", "changed_at": { "$date": "2024-03-05T09:05:00Z" }, "changed_by": "system" } ]
+  },
+  {
+    "_id": { "$oid": "00000004" },
+    "customer_id": { "$oid": "65000003" },
+    "created_at": { "$date": "2024-03-10T12:00:00Z" },
+    "status": "CANCELED",
+    "fulfillment": { "status": "FAILED", "assigned_at": null },
+    "items": [ { "product_id": { "$oid": "95000004" }, "name": "Pentesting", "quantity": 1, "unit_price": 500.0 } ],
+    "payments": [ { "attempt_id": 1, "status": "FAILED", "method": "PayPal", "date": { "$date": "2024-03-10T12:05:00Z" } } ],
+    "status_history": [ { "from_status": "CREATED", "to_status": "CANCELED", "changed_at": { "$date": "2024-03-10T12:10:00Z" }, "changed_by": "user" } ]
+  },
+  {
+    "_id": { "$oid": "00000005" },
+    "customer_id": { "$oid": "65000004" },
+    "created_at": { "$date": "2024-03-12T18:00:00Z" },
+    "status": "PAID",
+    "fulfillment": { "status": "ASSIGNED", "assigned_at": { "$date": "2024-03-12T18:30:00Z" } },
+    "items": [ { "product_id": { "$oid": "95000009" }, "name": "Plan Ads", "quantity": 1, "unit_price": 120.0 } ],
+    "payments": [ { "attempt_id": 1, "status": "APPROVED", "method": "PayPal", "date": { "$date": "2024-03-12T18:05:00Z" } } ],
+    "status_history": [ { "from_status": "CREATED", "to_status": "PAID", "changed_at": { "$date": "2024-03-12T18:05:00Z" }, "changed_by": "system" } ]
+  },
+  {
+    "_id": { "$oid": "00000006" },
+    "customer_id": { "$oid": "65000001" },
+    "created_at": { "$date": "2024-03-15T11:00:00Z" },
+    "status": "PAID",
+    "fulfillment": { "status": "PENDING", "assigned_at": null },
+    "items": [ { "product_id": { "$oid": "95000002" }, "name": "Landing HTML", "quantity": 2, "unit_price": 20.0 } ],
+    "payments": [ { "attempt_id": 1, "status": "APPROVED", "method": "Credit Card", "date": { "$date": "2024-03-15T11:05:00Z" } } ],
+    "status_history": [ { "from_status": "CREATED", "to_status": "PAID", "changed_at": { "$date": "2024-03-15T11:05:00Z" }, "changed_by": "system" } ]
+  },
+  {
+    "_id": { "$oid": "00000007" },
+    "customer_id": { "$oid": "65000005" },
+    "created_at": { "$date": "2024-03-18T14:00:00Z" },
+    "status": "IN_PROGRESS",
+    "fulfillment": { "status": "ASSIGNED", "assigned_at": { "$date": "2024-03-18T14:30:00Z" } },
+    "items": [ { "product_id": { "$oid": "95000008" }, "name": "Config Server", "quantity": 1, "unit_price": 80.0 } ],
+    "payments": [ { "attempt_id": 1, "status": "APPROVED", "method": "Credit Card", "date": { "$date": "2024-03-18T14:05:00Z" } } ],
+    "status_history": [ { "from_status": "PAID", "to_status": "IN_PROGRESS", "changed_at": { "$date": "2024-03-18T14:30:00Z" }, "changed_by": "admin" } ]
+  },
+  {
+    "_id": { "$oid": "00000008" },
+    "customer_id": { "$oid": "65000002" },
+    "created_at": { "$date": "2024-03-20T10:00:00Z" },
+    "status": "PAID",
+    "fulfillment": { "status": "PENDING", "assigned_at": null },
+    "items": [ { "product_id": { "$oid": "95000010" }, "name": "Auditoría SEO", "quantity": 1, "unit_price": 90.0 } ],
+    "payments": [ { "attempt_id": 1, "status": "FAILED", "method": "Credit Card", "date": { "$date": "2024-03-20T10:05:00Z" } } ],
+    "status_history": [ { "from_status": "CREATED", "to_status": "PAID", "changed_at": { "$date": "2024-03-20T10:05:00Z" }, "changed_by": "system" } ]
+  }
+]

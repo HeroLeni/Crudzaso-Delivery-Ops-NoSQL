@@ -1,0 +1,7 @@
+[
+  { "_id": { "$oid": "65000001" }, "name": "Juan Perez", "email": "juan@example.com", "address": "Calle 123, Ciudad" },
+  { "_id": { "$oid": "65000002" }, "name": "Maria Garcia", "email": "maria@example.com", "address": "Av. Siempre Viva 742" },
+  { "_id": { "$oid": "65000003" }, "name": "Carlos Ruiz", "email": "carlos@example.com", "address": "Paseo del Sol 10" },
+  { "_id": { "$oid": "65000004" }, "name": "Ana Lopez", "email": "ana@example.com", "address": "Ruta 66, Local 4" },
+  { "_id": { "$oid": "65000005" }, "name": "Luis Soto", "email": "luis@example.com", "address": "Interior 5, Edificio A" }
+]

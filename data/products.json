@@ -1,0 +1,12 @@
+[
+  { "_id": { "$oid": "95000001" }, "name": "Plantilla React Dashboard", "description": "Admin panel profesional", "price": 45.0, "seller_id": { "$oid": "75000001" }, "category_id": { "$oid": "85000001" }, "is_active": true },
+  { "_id": { "$oid": "95000002" }, "name": "Landing Page HTML", "description": "SEO friendly", "price": 20.0, "seller_id": { "$oid": "75000001" }, "category_id": { "$oid": "85000001" }, "is_active": true },
+  { "_id": { "$oid": "95000003" }, "name": "Auditoría Web Básica", "description": "Escaneo de puertos", "price": 150.0, "seller_id": { "$oid": "75000002" }, "category_id": { "$oid": "85000002" }, "is_active": true },
+  { "_id": { "$oid": "95000004" }, "name": "Pentesting Avanzado", "description": "Reporte completo", "price": 500.0, "seller_id": { "$oid": "75000002" }, "category_id": { "$oid": "85000002" }, "is_active": true },
+  { "_id": { "$oid": "95000005" }, "name": "Sesión 1h Python", "description": "Mentoría 1 a 1", "price": 60.0, "seller_id": { "$oid": "75000003" }, "category_id": { "$oid": "85000003" }, "is_active": true },
+  { "_id": { "$oid": "95000006" }, "name": "Pack 5 Sesiones", "description": "Desarrollo profesional", "price": 250.0, "seller_id": { "$oid": "75000003" }, "category_id": { "$oid": "85000003" }, "is_active": true },
+  { "_id": { "$oid": "95000007" }, "name": "Soporte Remoto 1h", "description": "Arreglo urgente", "price": 40.0, "seller_id": { "$oid": "75000001" }, "category_id": { "$oid": "85000004" }, "is_active": true },
+  { "_id": { "$oid": "95000008" }, "name": "Configuración Server", "description": "Ubuntu/Nginx", "price": 80.0, "seller_id": { "$oid": "75000001" }, "category_id": { "$oid": "85000004" }, "is_active": true },
+  { "_id": { "$oid": "95000009" }, "name": "Plan Ads Mensual", "description": "Gestión de campañas", "price": 120.0, "seller_id": { "$oid": "75000003" }, "category_id": { "$oid": "85000005" }, "is_active": true },
+  { "_id": { "$oid": "95000010" }, "name": "Auditoría SEO", "description": "Keywords y contenido", "price": 90.0, "seller_id": { "$oid": "75000002" }, "category_id": { "$oid": "85000005" }, "is_active": true }
+]

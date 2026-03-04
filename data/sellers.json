@@ -1,0 +1,5 @@
+[
+  { "_id": { "$oid": "75000001" }, "business_name": "DevTemplates S.A.", "rating": 4.8 },
+  { "_id": { "$oid": "75000002" }, "business_name": "Security Audit Pro", "rating": 4.9 },
+  { "_id": { "$oid": "75000003" }, "business_name": "Digital Mentor Group", "rating": 4.5 }
+]

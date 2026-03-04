@@ -1,0 +1,7 @@
+[
+  { "_id": { "$oid": "85000001" }, "name": "Desarrollo Web" },
+  { "_id": { "$oid": "85000002" }, "name": "Ciberseguridad" },
+  { "_id": { "$oid": "85000003" }, "name": "Mentorías" },
+  { "_id": { "$oid": "85000004" }, "name": "Soporte Técnico" },
+  { "_id": { "$oid": "85000005" }, "name": "Marketing Digital" }
+]
